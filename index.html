@@ -3,38 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Подготовка к ЕГЭ на максимум</title>
+    <title>Готовимся к ЕГЭ-2027 вместе с Севой</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <a class="skip-link" href="#subjects">Перейти к предметам</a>
     <header>
         <div class="container">
-            <h1>ЕГЭ Платформа</h1>
-            <p>Готовься к экзаменам эффективно и без стресса</p>
+            <h1>Привет, <span id="student-name">Сева</span>!</h1>
+            <p>Готовимся к ЕГЭ-2027 спокойно и по шагам: найдём слабые места, подтянем их и проверим прогресс.</p>
             <a href="#subjects" class="btn">Выбрать предмет</a>
         </div>
     </header>
 
-    <section id="subjects" class="container">
-        <h2>Популярные предметы</h2>
-        <div class="cards">
-            <div class="card">
-                <h3>Профильная математика</h3>
-                <p>Уравнения, геометрия, параметры и финансовая математика.</p>
+    <main>
+        <div id="banner" class="container banner" hidden></div>
+
+        <section id="subjects" class="container" aria-labelledby="subjects-title">
+            <h2 id="subjects-title">Мои предметы</h2>
+            <div class="cards">
+                <a class="card" href="subject.html?id=math-profile" data-subject="math-profile">
+                    <h3><span aria-hidden="true">📐</span> Профильная математика</h3>
+                    <p>Уравнения, геометрия, вероятность, производная, параметры и экономические задачи.</p>
+                    <p class="status" data-status>Диагностика ещё не пройдена</p>
+                </a>
+                <a class="card" href="subject.html?id=informatics" data-subject="informatics">
+                    <h3><span aria-hidden="true">💻</span> Информатика</h3>
+                    <p>Логика, алгоритмы, электронные таблицы и программирование.</p>
+                    <p class="status" data-status>Диагностика ещё не пройдена</p>
+                </a>
+                <a class="card" href="subject.html?id=physics" data-subject="physics">
+                    <h3><span aria-hidden="true">⚛️</span> Физика</h3>
+                    <p>Механика, электродинамика, термодинамика, оптика и квантовая физика.</p>
+                    <p class="status" data-status>Диагностика ещё не пройдена</p>
+                </a>
+                <a class="card" href="subject.html?id=russian" data-subject="russian">
+                    <h3><span aria-hidden="true">📝</span> Русский язык</h3>
+                    <p>Нормы, орфография, пунктуация и сочинение.</p>
+                    <p class="status" data-status>Диагностика ещё не пройдена</p>
+                </a>
             </div>
-            <div class="card">
-                <h3>Информатика</h3>
-                <p>Решение задач на Python, логика, электронные таблицы.</p>
-            </div>
-            <div class="card">
-                <h3>Русский язык</h3>
-                <p>Сочинение, орфография, пунктуация и все правила.</p>
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <footer>
-        <p>&copy; 2026 Подготовка к ЕГЭ. Все права защищены.</p>
+        <p>Личный сайт для самостоятельной подготовки. Материалы ФИПИ, источник указан у каждого задания.</p>
+        <p>Баллы показываются ориентировочно по шкале 2026 года: шкала ЕГЭ-2027 будет утверждена весной 2027 года.</p>
     </footer>
+
+    <script type="module" src="js/app.js"></script>
 </body>
 </html>

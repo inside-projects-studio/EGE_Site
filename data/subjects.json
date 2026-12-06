@@ -1,0 +1,39 @@
+{
+  "examYear": 2027,
+  "source": {
+    "origin": "fipi-demo-2027",
+    "year": 2027,
+    "label": "спецификации КИМ ЕГЭ-2027, утверждены 13.11.2026",
+    "url": "https://fipi.ru/ege/demoversii-specifikacii-kodifikatory"
+  },
+  "subjects": [
+    {
+      "id": "math-profile",
+      "title": "Профильная математика",
+      "icon": "📐",
+      "description": "Уравнения, геометрия, вероятность, производная, параметры и экономические задачи.",
+      "exam": { "tasks": 19, "maxPrimary": 32, "minutes": 235 }
+    },
+    {
+      "id": "informatics",
+      "title": "Информатика",
+      "icon": "💻",
+      "description": "Логика, алгоритмы, электронные таблицы и программирование.",
+      "exam": { "tasks": 27, "maxPrimary": 29, "minutes": 235 }
+    },
+    {
+      "id": "physics",
+      "title": "Физика",
+      "icon": "⚛️",
+      "description": "Механика, электродинамика, термодинамика, оптика и квантовая физика.",
+      "exam": { "tasks": 26, "maxPrimary": 45, "minutes": 235 }
+    },
+    {
+      "id": "russian",
+      "title": "Русский язык",
+      "icon": "📝",
+      "description": "Нормы, орфография, пунктуация и сочинение.",
+      "exam": { "tasks": 27, "maxPrimary": 50, "minutes": 210 }
+    }
+  ]
+}
